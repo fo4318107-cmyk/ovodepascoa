@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra - Eggeo</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .checkout-container {
+            max-width: 500px;
+            margin: 20px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border: 2px solid #F8C8DC;
+        }
+
+        .payment-option {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin: 10px 0;
+            border: 2px solid #FFF5F7;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .payment-option:hover {
+            border-color: #F8C8DC;
+            background-color: #FFF5F7;
+        }
+
+        .payment-option input {
+            margin-right: 15px;
+            accent-color: #825E5C;
+        }
+
+        .payment-option label {
+            font-weight: bold;
+            color: #825E5C;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            width: 100%;
+        }
+
+        .icon {
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        .finish-button {
+            width: 100%;
+            background-color: #825E5C;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .finish-button:hover {
+            background-color: #F8C8DC;
+            color: #825E5C;
+        }
+
+        .summary {
+            text-align: left;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #D2B48C;
+        }
+    </style>
+</head>
+<body>
+    <header><div class="logo-eggeo">EGGEO</div></header>
+    
+    <div class="container">
+        <div class="checkout-container">
+            <h2>Finalizar seu Pedido 🎀</h2>
+            
+            <div class="summary">
+                <p><strong>Produto:</strong> Ovo de Páscoa Selecionado</p>
+                <p><strong>Total:</strong> R$ 00,00 (Simulado)</p>
+            </div>
+
+            <h3>Escolha a forma de pagamento:</h3>
+            
+            <form action="#">
+                <div class="payment-option">
+                    <input type="radio" id="pix" name="pay" checked>
+                    <label for="pix"><span class="icon">📱</span> Pix (5% de desconto)</label>
+                </div>
+
+                <div class="payment-option">
+                    <input type="radio" id="credito" name="pay">
+                    <label for="credito"><span class="icon">💳</span> Cartão de Crédito</label>
+                </div>
+
+                <div class="payment-option">
+                    <input type="radio" id="debito" name="pay">
+                    <label for="debito"><span class="icon">💸</span> Cartão de Débito</label>
+                </div>
+
+                <div class="payment-option">
+                    <input type="radio" id="online" name="pay">
+                    <label for="online"><span class="icon">🌐</span> Cartão Online / Virtual</label>
+                </div>
+
+                <div class="payment-option">
+                    <input type="radio" id="dinheiro" name="pay">
+                    <label for="dinheiro"><span class="icon">💵</span> Dinheiro (Na entrega)</label>
+                </div>
+
+                <button type="button" class="finish-button" onclick="alert('Pedido realizado com sucesso! Prepare o coração para essa doçura.')">
+                    CONFIRMAR PAGAMENTO
+                </button>
+            </form>
+            
+            <br>
+            <a href="produtos.html" style="color: #825E5C; text-decoration: none; font-size: 0.9rem;">← Voltar para a vitrine</a>
+        </div>
+    </div>
+</body>
+</html>

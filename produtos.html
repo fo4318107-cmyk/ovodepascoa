@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossos Produtos - Eggeo</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos específicos para a vitrine de produtos */
+        .section-title {
+            color: #825E5C;
+            margin-top: 40px;
+            border-bottom: 2px solid #F8C8DC;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            border: 2px solid #F8C8DC;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+        }
+
+        /* Efeito de movimento solicitado */
+        .product-card:hover {
+            transform: scale(1.05) rotate(3deg);
+            border-color: #825E5C;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            color: #825E5C;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .buy-button {
+            background-color: #F8C8DC;
+            color: #825E5C;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .buy-button:hover {
+            background-color: #825E5C;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-eggeo">EGGEO</div>
+    </header>
+    
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="historia.html">Nossa História</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <div class="container">
+        <div class="welcome-banner">🍫 Nossa Vitrine de Páscoa 🍫</div>
+        
+        <h2 class="section-title">Ovos Clássicos & Gourmet</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://tribunadoplanalto.com.br/wp-content/uploads/2024/03/ovo-pistache.jpg" alt="Ovo de Pistache">
+                <h3>Ovo de Pistache</h3>
+                <p>Chocolate branco com pedaços de pistache iraniano.</p>
+                <div class="price">R$ 89,90</div>
+                <button class="buy-button" onclick="window.location.href='pagamento.html'">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://s03.video.glbimg.com/x720/11503262.jpg" alt="Ovo de Colher">
+                <h3>Ovo de Colher Ninho</h3>
+                <p>Recheio cremoso de Leite Ninho e Nutella.</p>
+                <div class="price">R$ 75,00</div>
+                <button class="buy-button" onclick="window.location.href='pagamento.html'">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://s2-casavogue.glbimg.com/h13zuZ6dK_9eJMD8fEmx0C-0GFI=/0x0:1500x1000/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_d72fd4bf0af74c0c89d27a5a226dbbf8/internal_photos/bs/2023/H/b/ZSXFvwQxe0l7JwNuoK6w/71dmunmeqll.-ac-sl1500-.jpg" alt="Ovo 70% Cacau">
+                <h3>Intenso 70% Cacau</h3>
+                <p>Para paladares refinados. Vegano e sem lactose.</p>
+                <div class="price">R$ 68,00</div>
+               <button class="buy-button" onclick="window.location.href='pagamento.html'">Comprar</button>
+            </div>
+        </div>
+
+        <h2 class="section-title">Mimos e Lembrancinhas</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://www.mamacida.com.br/image/cache/data/trufa-recheada-site-650x650.jpg" alt="Caixa de Trufas">
+                <h3>Caixa de Trufas</h3>
+                <p>Mix de 12 trufas artesanais variadas.</p>
+                <div class="price">R$ 42,00</div>
+               <button class="buy-button" onclick="window.location.href='pagamento.html'">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_akcK0dfpLVx263yiXTpBQ2GjFzaxFuH7vQ&s" alt="Coelhinho">
+                <h3>Coelho de Chocolate</h3>
+                <p>O presente perfeito para os pequenos.</p>
+                <div class="price">R$ 25,90</div>
+                <button class="buy-button" onclick="window.location.href='pagamento.html'">Comprar</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://cdn.awsli.com.br/2610/2610989/produto/346652917/kit-confeiteiro2-53sj9tfxom.png" alt="Kit Confeiteiro">
+                <h3>Kit Confeiteiro</h3>
+                <p>Monte seu próprio ovo em casa!</p>
+                <div class="price">R$ 55,00</div>
+                <button class="buy-button" onclick="window.location.href='pagamento.html'">Comprar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer style="margin-top: 50px;">
+        <p>&copy; 2024 Eggeo Chocolates Artesanais</p>
+    </footer>
+</body>
+</html>
